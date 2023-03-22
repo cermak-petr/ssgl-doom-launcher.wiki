@@ -1,4 +1,4 @@
-# Guide for building SSGL from source
+# Building SSGL from source
 ## 1. Download the source
 * Download [this archive](https://github.com/cermak-petr/ssgl-doom-launcher/archive/refs/heads/latest.zip)  
 * Extract it in some directory
