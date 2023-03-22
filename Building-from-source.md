@@ -14,7 +14,7 @@
 * If on MacOS, install dmg-license  
 `npm install dmg-license`
 ## 5. Build package for your OS
-* In the "app" folder, run this command:  
+* Still in the "app" folder, run this command:  
 `npm run package`
 ## 6. Run SSGL
 * Navigate to "ssgl-doom-launcher/app/dist" in your file manager
